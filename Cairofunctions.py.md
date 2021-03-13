@@ -61,3 +61,36 @@ j = cairofunctions.Point(x2, y2)
 
 transform = cairofunctions.Transform(i, j)
 ```
+
+The Transform object has the following fields.
+
+|Field|Description|
+|-|-|
+|i|X Axis Unit Vector|
+|j|Y Axis Unit Vector|
+
+The Transform object can be multiplied with a Point object. See the Example below.
+
+```python
+import cairofunctions
+
+i = cairofunctions.Point(0,1)
+j = cairofunctions.Point(-1,0)
+
+rot90 = cairofunctions.Transform(i, j) # Linear Transformation corresponding to a pi/2 radians rotation.
+
+point = cairofunctions.Point(2,3)
+
+point_rotated = rot90 * point # Applies Linear Transformation to point.
+
+print(f"Original Point = {point.x, point.y}\n"
+    f"Transformed Point = {point_rotated.x, point_rotated.y}"
+)
+"""
+Sample Output:
+
+Original Point = (2, 3)
+Transformed Point = (-3, 2)
+"""
+
+```
