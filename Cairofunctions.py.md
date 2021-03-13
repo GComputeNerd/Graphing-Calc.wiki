@@ -1,4 +1,4 @@
-This contains all my PyCairo objects and functions. 
+The `cairofunctions.py` file contains all the objects and functions used for graphing. A table of objects is given below.
 
 # Objects
 
