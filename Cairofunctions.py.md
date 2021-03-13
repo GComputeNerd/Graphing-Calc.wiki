@@ -8,3 +8,33 @@ The `cairofunctions.py` file contains all the objects and functions used for gra
 |Transform|These are 2 Dimensional linear transformations. When multiplied with a point, they output the transformed point.|
 |Context|This contains most of the code that draws to the cairo context.|
 |Coordinate Grid|This objects contains the Coordinate Grid. To plot, you need to define a coordinate grid.|
+
+---
+
+# Point
+
+These are used like vectors. Used to describe coordinates, locations, unit vectors, etc.
+
+To make a point object, use the following syntax.
+
+```python
+import cairofunctions
+
+point = cairofunctions.Point(x, y) # x and y are floats, that represent the X-Coordinate and Y-Coordinate Respectively.
+```
+
+Points have 2 fields. Given in the table below.
+
+|Field|Description|
+|-|-|
+|x|Gives the x coordinate of the point object.|
+|y|Gives the y coordinate of the point object.|
+
+The behavior of point objects with operators is given in the table below.
+
+|Operator|Return Type|Function|
+|-|-|-|
+|Point + Point|Point|This adds the corresponding X and Y coordinates of the points.|
+|Point * Scalar|Point|This scales the X and Y coordinates by a scalar.|
+|Point - Point|Point|This subtracts the corresponding X and Y coordinates of the points.|
+|Point / Scalar|Point|This scales the X and Y coordinates down by a scalar.|
