@@ -1,12 +1,10 @@
 This contains all my PyCairo objects and functions. 
 
-# Functions
-
-|Function Name|Function|
-|-|-|
-|add(Point p1, Point p2)|Adds p1 and p2|
-|scale(Point p, Scalar n)|Scales p by n|
-|coords(Point ORIGIN, Point i, Point j, x, y)||
-
 # Objects
 
+|Object|Description|
+|-|-|
+|Point|These are used like vectors. Used to describe coordinates, locations, unit vectors, etc.|
+|Transform|These are 2 Dimensional linear transformations. When multiplied with a point, they output the transformed point.|
+|Context|This contains most of the code that draws to the cairo context.|
+|Coordinate Grid|This objects contains the Coordinate Grid. To plot, you need to define a coordinate grid.|
