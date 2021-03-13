@@ -38,3 +38,10 @@ The behavior of point objects with operators is given in the table below.
 |Point * Scalar|Point|This scales the X and Y coordinates by a scalar.|
 |Point - Point|Point|This subtracts the corresponding X and Y coordinates of the points.|
 |Point / Scalar|Point|This scales the X and Y coordinates down by a scalar.|
+
+The methods that the point object has is given in the table below.
+
+|Method|Return Type|Function|
+|-|-|-|
+|mod|float|Returns the Euclidean Length of the Point.|
+|norm|Point|Returns the unit vector in the direction of the Point.|
