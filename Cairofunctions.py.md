@@ -45,3 +45,19 @@ The methods that the point object has is given in the table below.
 |-|-|-|
 |mod|float|Returns the Euclidean Length of the Point.|
 |norm|Point|Returns the unit vector in the direction of the Point.|
+
+# Transform
+
+When multiplied with a point, the Transform object returns the transformed Point.
+
+To make a Transform object, use the following syntax.
+
+```python
+import cairofunctions
+
+# The unit vectors of the transformed coordinate system
+i = cairofunctions.Point(x1, y1)
+j = cairofunctions.Point(x2, y2)
+
+transform = cairofunctions.Transform(i, j)
+```
